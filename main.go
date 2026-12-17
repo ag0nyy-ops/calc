@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/ag0nyy-ops/revived/calc/internal/expr"
+	"github.com/ag0nyy-ops/calc/internal/expr"
 )
 
 const usage = `usage: calc [expression...]
